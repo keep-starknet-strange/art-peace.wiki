@@ -63,7 +63,8 @@ There was some impact on community members' social media, like the "Ducks Everyo
 
 - Super cheap and fun games are feasible on Starknet.
 - Importance of community interaction and giving them alternative ways to engage on Starknet.
-- Using "Pending" transactions for indexing optimistic frontends is very important for focg.                                                                                    - There are ways games can use sub-blocktime timers if the time can be provided by the user.
+- Using "Pending" transactions for indexing optimistic frontends is very important for focg.
+- There are ways games can use sub-blocktime timers if the time can be provided by the user.
 - We lack a really good "Sign-in with Starknet" equivalent to "Sign-in with Ethereum".
 Personal learnings: This is the first time I've focused heavily on contract-level optimizations to make the game super cheap.
   * Only store what is needed to compute the future state on-chain.
